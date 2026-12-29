@@ -1,0 +1,1251 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1116.2056                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='5b5c406b2a5e27505faa5a27b9b8298ed45d4a3777ff53643ebf9cb1610f20c7' _.fcp.WorkbookFingerprinting.true...creator-author-id='5b5c406b2a5e27505faa5a27b9b8298ed45d4a3777ff53643ebf9cb1610f20c7' _.fcp.WorkbookFingerprinting.true...creator-license-type='public' _.fcp.WorkbookFingerprinting.true...creator-machine-id='5b5c406b2a5e27505faa5a27b9b8298ed45d4a3777ff53643ebf9cb1610f20c7' _.fcp.WorkbookFingerprinting.true...license-type='public' _.fcp.WorkbookFingerprinting.true...machine-id='5b5c406b2a5e27505faa5a27b9b8298ed45d4a3777ff53643ebf9cb1610f20c7' original-version='18.1' source-build='2026.3.1 (20263.26.1116.2056)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='userneedsresult1' inline='true' name='federated.17urufa1qqcxo71e8u7nx0vartiy' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='userneedsresult1' name='textscan.15b53lw1wtiygy192srod0abmqzl'>
+            <connection class='textscan' directory='C:/Users/moiza' filename='userneedsresult1.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.15b53lw1wtiygy192srod0abmqzl' name='userneedsresult1.csv' table='[userneedsresult1#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='integer' name='department_code' ordinal='0' />
+            <column datatype='integer' name='insee_commune_code' ordinal='1' />
+            <column datatype='string' name='commune_name' ordinal='2' />
+            <column datatype='integer' name='first_year' ordinal='3' />
+            <column datatype='integer' name='last_year' ordinal='4' />
+            <column datatype='integer' name='consecutive_failed_years' ordinal='5' />
+            <column datatype='integer' name='assessed_samples' ordinal='6' />
+            <column datatype='integer' name='non_compliant_samples' ordinal='7' />
+            <column datatype='real' name='failure_rate_pct' ordinal='8' />
+            <column datatype='string' name='failure_reason' ordinal='9' />
+            <column datatype='integer' name='bact_failed_samples' ordinal='10' />
+            <column datatype='integer' name='chem_failed_samples' ordinal='11' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[userneedsresult1.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>department_code</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[department_code]</local-name>
+            <parent-name>[userneedsresult1.csv]</parent-name>
+            <remote-alias>department_code</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>insee_commune_code</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[insee_commune_code]</local-name>
+            <parent-name>[userneedsresult1.csv]</parent-name>
+            <remote-alias>insee_commune_code</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>commune_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[commune_name]</local-name>
+            <parent-name>[userneedsresult1.csv]</parent-name>
+            <remote-alias>commune_name</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>first_year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[first_year]</local-name>
+            <parent-name>[userneedsresult1.csv]</parent-name>
+            <remote-alias>first_year</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>last_year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[last_year]</local-name>
+            <parent-name>[userneedsresult1.csv]</parent-name>
+            <remote-alias>last_year</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>consecutive_failed_years</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[consecutive_failed_years]</local-name>
+            <parent-name>[userneedsresult1.csv]</parent-name>
+            <remote-alias>consecutive_failed_years</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>assessed_samples</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[assessed_samples]</local-name>
+            <parent-name>[userneedsresult1.csv]</parent-name>
+            <remote-alias>assessed_samples</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>non_compliant_samples</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[non_compliant_samples]</local-name>
+            <parent-name>[userneedsresult1.csv]</parent-name>
+            <remote-alias>non_compliant_samples</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>failure_rate_pct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[failure_rate_pct]</local-name>
+            <parent-name>[userneedsresult1.csv]</parent-name>
+            <remote-alias>failure_rate_pct</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>failure_reason</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[failure_reason]</local-name>
+            <parent-name>[userneedsresult1.csv]</parent-name>
+            <remote-alias>failure_reason</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>bact_failed_samples</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[bact_failed_samples]</local-name>
+            <parent-name>[userneedsresult1.csv]</parent-name>
+            <remote-alias>bact_failed_samples</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>chem_failed_samples</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[chem_failed_samples]</local-name>
+            <parent-name>[userneedsresult1.csv]</parent-name>
+            <remote-alias>chem_failed_samples</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name='[:Measure Names]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;[federated.17urufa1qqcxo71e8u7nx0vartiy].[__tableau_internal_object_id__].[cnt:userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7:qk]&quot;' value='Chronic Failure Streaks' />
+        </aliases>
+      </column>
+      <column caption='Streak ID' datatype='string' name='[Calculation_1357629192937472]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='[commune_name] + &quot; (&quot; + STR([first_year]) + &quot;-&quot; + STR([last_year]) + &quot;)&quot;' />
+      </column>
+      <column caption='Weighted Failure Rate' datatype='real' default-format='p0.0%' name='[Calculation_1357629193101313]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([non_compliant_samples]) / SUM([assessed_samples])' />
+      </column>
+      <column caption='Distinct Communes' datatype='integer' name='[Calculation_1357629201641474]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNTD([insee_commune_code])' />
+      </column>
+      <column caption='userneedsresult1.csv' datatype='table' name='[__tableau_internal_object_id__].[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]' role='measure' type='quantitative' />
+      <column caption='Assessed Samples' datatype='integer' name='[assessed_samples]' role='measure' type='quantitative' />
+      <column caption='Bact Failed Samples' datatype='integer' name='[bact_failed_samples]' role='measure' type='quantitative' />
+      <column caption='Chem Failed Samples' datatype='integer' name='[chem_failed_samples]' role='measure' type='quantitative' />
+      <column caption='Commune Name' datatype='string' name='[commune_name]' role='dimension' type='nominal' />
+      <column caption='Consecutive Failed Years' datatype='integer' name='[consecutive_failed_years]' role='measure' type='quantitative' />
+      <column caption='Department Code' datatype='string' datatype-customized='true' name='[department_code]' role='dimension' type='nominal' />
+      <column caption='Failure Rate Pct' datatype='real' name='[failure_rate_pct]' role='measure' type='quantitative' />
+      <column caption='Failure Reason' datatype='string' name='[failure_reason]' role='dimension' type='nominal' />
+      <column caption='First Year' datatype='integer' name='[first_year]' role='dimension' type='quantitative' />
+      <column caption='Insee Commune Code' datatype='string' datatype-customized='true' name='[insee_commune_code]' role='dimension' type='nominal' />
+      <column caption='Last Year' datatype='integer' name='[last_year]' role='dimension' type='quantitative' />
+      <column caption='Non Compliant Samples' datatype='integer' name='[non_compliant_samples]' role='measure' type='quantitative' />
+      <column-instance column='[__tableau_internal_object_id__].[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7:qk]' pivot='key' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/moiza/AppData/Local/Temp/TableauTemp/#TableauTemp_0iwph2e0kfxrbp1314pup1mdjbef.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/10/2026 05:06:06 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>department_code</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[department_code]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>department_code</remote-alias>
+              <ordinal>0</ordinal>
+              <family>userneedsresult1.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>113</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>insee_commune_code</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[insee_commune_code]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>insee_commune_code</remote-alias>
+              <ordinal>1</ordinal>
+              <family>userneedsresult1.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>11726</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>commune_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[commune_name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>commune_name</remote-alias>
+              <ordinal>2</ordinal>
+              <family>userneedsresult1.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>9972</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>first_year</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[first_year]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>first_year</remote-alias>
+              <ordinal>3</ordinal>
+              <family>userneedsresult1.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>last_year</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[last_year]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>last_year</remote-alias>
+              <ordinal>4</ordinal>
+              <family>userneedsresult1.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>consecutive_failed_years</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[consecutive_failed_years]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>consecutive_failed_years</remote-alias>
+              <ordinal>5</ordinal>
+              <family>userneedsresult1.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>assessed_samples</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[assessed_samples]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>assessed_samples</remote-alias>
+              <ordinal>6</ordinal>
+              <family>userneedsresult1.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>540</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>non_compliant_samples</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[non_compliant_samples]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>non_compliant_samples</remote-alias>
+              <ordinal>7</ordinal>
+              <family>userneedsresult1.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>335</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>failure_rate_pct</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[failure_rate_pct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>failure_rate_pct</remote-alias>
+              <ordinal>8</ordinal>
+              <family>userneedsresult1.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2248</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>failure_reason</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[failure_reason]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>failure_reason</remote-alias>
+              <ordinal>9</ordinal>
+              <family>userneedsresult1.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>bact_failed_samples</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[bact_failed_samples]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>bact_failed_samples</remote-alias>
+              <ordinal>10</ordinal>
+              <family>userneedsresult1.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>181</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>chem_failed_samples</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[chem_failed_samples]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>chem_failed_samples</remote-alias>
+              <ordinal>11</ordinal>
+              <family>userneedsresult1.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>316</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Pakistan&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='userneedsresult1.csv' id='userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7'>
+            <properties context=''>
+              <relation connection='textscan.15b53lw1wtiygy192srod0abmqzl' name='userneedsresult1.csv' table='[userneedsresult1#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='integer' name='department_code' ordinal='0' />
+                  <column datatype='integer' name='insee_commune_code' ordinal='1' />
+                  <column datatype='string' name='commune_name' ordinal='2' />
+                  <column datatype='integer' name='first_year' ordinal='3' />
+                  <column datatype='integer' name='last_year' ordinal='4' />
+                  <column datatype='integer' name='consecutive_failed_years' ordinal='5' />
+                  <column datatype='integer' name='assessed_samples' ordinal='6' />
+                  <column datatype='integer' name='non_compliant_samples' ordinal='7' />
+                  <column datatype='real' name='failure_rate_pct' ordinal='8' />
+                  <column datatype='string' name='failure_reason' ordinal='9' />
+                  <column datatype='integer' name='bact_failed_samples' ordinal='10' />
+                  <column datatype='integer' name='chem_failed_samples' ordinal='11' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Department Breakdown'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='userneedsresult1' name='federated.17urufa1qqcxo71e8u7nx0vartiy' />
+          </datasources>
+          <datasource-dependencies datasource='federated.17urufa1qqcxo71e8u7nx0vartiy'>
+            <column caption='Weighted Failure Rate' datatype='real' default-format='p0.0%' name='[Calculation_1357629193101313]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([non_compliant_samples]) / SUM([assessed_samples])' />
+            </column>
+            <column caption='Distinct Communes' datatype='integer' name='[Calculation_1357629201641474]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNTD([insee_commune_code])' />
+            </column>
+            <column caption='Assessed Samples' datatype='integer' name='[assessed_samples]' role='measure' type='quantitative' />
+            <column caption='Department Code' datatype='string' datatype-customized='true' name='[department_code]' role='dimension' type='nominal' />
+            <column caption='Insee Commune Code' datatype='string' datatype-customized='true' name='[insee_commune_code]' role='dimension' type='nominal' />
+            <column caption='Non Compliant Samples' datatype='integer' name='[non_compliant_samples]' role='measure' type='quantitative' />
+            <column-instance column='[department_code]' derivation='None' name='[none:department_code:nk]' pivot='key' type='nominal' />
+            <column-instance column='[non_compliant_samples]' derivation='Sum' name='[sum:non_compliant_samples:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1357629193101313]' derivation='User' name='[usr:Calculation_1357629193101313:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1357629201641474]' derivation='User' name='[usr:Calculation_1357629201641474:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.17urufa1qqcxo71e8u7nx0vartiy].[none:department_code:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.17urufa1qqcxo71e8u7nx0vartiy].[usr:Calculation_1357629201641474:qk]' shelf='rows' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.17urufa1qqcxo71e8u7nx0vartiy].[none:department_code:nk]' value='188' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <tooltip column='[federated.17urufa1qqcxo71e8u7nx0vartiy].[sum:non_compliant_samples:qk]' />
+              <tooltip column='[federated.17urufa1qqcxo71e8u7nx0vartiy].[usr:Calculation_1357629193101313:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.17urufa1qqcxo71e8u7nx0vartiy].[none:department_code:nk]</rows>
+        <cols>[federated.17urufa1qqcxo71e8u7nx0vartiy].[usr:Calculation_1357629201641474:qk]</cols>
+      </table>
+      <simple-id uuid='{7CC0DEE0-3CA8-423B-8474-0AD78BA73BDC}' />
+    </worksheet>
+    <worksheet name='Failure Reason'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='userneedsresult1' name='federated.17urufa1qqcxo71e8u7nx0vartiy' />
+          </datasources>
+          <datasource-dependencies datasource='federated.17urufa1qqcxo71e8u7nx0vartiy'>
+            <column-instance column='[__tableau_internal_object_id__].[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7:qk]' pivot='key' type='quantitative' />
+            <column caption='userneedsresult1.csv' datatype='table' name='[__tableau_internal_object_id__].[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]' role='measure' type='quantitative' />
+            <column caption='Failure Reason' datatype='string' name='[failure_reason]' role='dimension' type='nominal' />
+            <column-instance column='[failure_reason]' derivation='None' name='[none:failure_reason:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.17urufa1qqcxo71e8u7nx0vartiy].[__tableau_internal_object_id__].[cnt:userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7:qk]' scope='cols' value='Non-Compliant Streak Count' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.17urufa1qqcxo71e8u7nx0vartiy].[none:failure_reason:nk]' value='200' />
+          </style-rule>
+          <style-rule element='legend'>
+            <format attr='col-width' field='[federated.17urufa1qqcxo71e8u7nx0vartiy].[none:failure_reason:nk]' value='300' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.17urufa1qqcxo71e8u7nx0vartiy].[none:failure_reason:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.17urufa1qqcxo71e8u7nx0vartiy].[none:failure_reason:nk]</rows>
+        <cols>[federated.17urufa1qqcxo71e8u7nx0vartiy].[__tableau_internal_object_id__].[cnt:userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7:qk]</cols>
+      </table>
+      <simple-id uuid='{FC6D0ACF-9431-4E6E-A8A7-C2D90C1E04F0}' />
+    </worksheet>
+    <worksheet name='KPI Summary'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='userneedsresult1' name='federated.17urufa1qqcxo71e8u7nx0vartiy' />
+          </datasources>
+          <datasource-dependencies datasource='federated.17urufa1qqcxo71e8u7nx0vartiy'>
+            <column caption='Weighted Failure Rate' datatype='real' default-format='p0.0%' name='[Calculation_1357629193101313]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([non_compliant_samples]) / SUM([assessed_samples])' />
+            </column>
+            <column caption='Distinct Communes' datatype='integer' name='[Calculation_1357629201641474]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNTD([insee_commune_code])' />
+            </column>
+            <column-instance column='[__tableau_internal_object_id__].[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7:qk]' pivot='key' type='quantitative' />
+            <column caption='userneedsresult1.csv' datatype='table' name='[__tableau_internal_object_id__].[userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7]' role='measure' type='quantitative' />
+            <column caption='Assessed Samples' datatype='integer' name='[assessed_samples]' role='measure' type='quantitative' />
+            <column caption='Consecutive Failed Years' datatype='integer' name='[consecutive_failed_years]' role='measure' type='quantitative' />
+            <column caption='Insee Commune Code' datatype='string' datatype-customized='true' name='[insee_commune_code]' role='dimension' type='nominal' />
+            <column-instance column='[consecutive_failed_years]' derivation='Max' name='[max:consecutive_failed_years:qk]' pivot='key' type='quantitative' />
+            <column caption='Non Compliant Samples' datatype='integer' name='[non_compliant_samples]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_1357629193101313]' derivation='User' name='[usr:Calculation_1357629193101313:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1357629201641474]' derivation='User' name='[usr:Calculation_1357629201641474:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.17urufa1qqcxo71e8u7nx0vartiy].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.17urufa1qqcxo71e8u7nx0vartiy].[max:consecutive_failed_years:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.17urufa1qqcxo71e8u7nx0vartiy].[__tableau_internal_object_id__].[cnt:userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.17urufa1qqcxo71e8u7nx0vartiy].[usr:Calculation_1357629201641474:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.17urufa1qqcxo71e8u7nx0vartiy].[usr:Calculation_1357629193101313:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <manual-sort column='[federated.17urufa1qqcxo71e8u7nx0vartiy].[:Measure Names]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;[federated.17urufa1qqcxo71e8u7nx0vartiy].[max:consecutive_failed_years:qk]&quot;</bucket>
+              <bucket>&quot;[federated.17urufa1qqcxo71e8u7nx0vartiy].[__tableau_internal_object_id__].[cnt:userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7:qk]&quot;</bucket>
+              <bucket>&quot;[federated.17urufa1qqcxo71e8u7nx0vartiy].[usr:Calculation_1357629201641474:qk]&quot;</bucket>
+              <bucket>&quot;[federated.17urufa1qqcxo71e8u7nx0vartiy].[usr:Calculation_1357629193101313:qk]&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <filter class='quantitative' column='[federated.17urufa1qqcxo71e8u7nx0vartiy].[__tableau_internal_object_id__].[cnt:userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7:qk]' included-values='in-range' />
+          <slices>
+            <column>[federated.17urufa1qqcxo71e8u7nx0vartiy].[:Measure Names]</column>
+            <column>[federated.17urufa1qqcxo71e8u7nx0vartiy].[__tableau_internal_object_id__].[cnt:userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.17urufa1qqcxo71e8u7nx0vartiy].[:Measure Names]' value='225' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.17urufa1qqcxo71e8u7nx0vartiy].[Multiple Values]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontsize='15'>&lt;</run>
+                <run bold='true' fontsize='15'>[federated.17urufa1qqcxo71e8u7nx0vartiy].[Multiple Values]</run>
+                <run bold='true' fontsize='15'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols>[federated.17urufa1qqcxo71e8u7nx0vartiy].[:Measure Names]</cols>
+      </table>
+      <simple-id uuid='{BDF540C9-21D8-4F57-924F-1EA2E04A55E4}' />
+    </worksheet>
+    <worksheet name='Non Compliance Heat Map'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='userneedsresult1' name='federated.17urufa1qqcxo71e8u7nx0vartiy' />
+          </datasources>
+          <datasource-dependencies datasource='federated.17urufa1qqcxo71e8u7nx0vartiy'>
+            <column caption='Commune Name' datatype='string' name='[commune_name]' role='dimension' type='nominal' />
+            <column caption='Consecutive Failed Years' datatype='integer' name='[consecutive_failed_years]' role='measure' type='quantitative' />
+            <column caption='Department Code' datatype='string' datatype-customized='true' name='[department_code]' role='dimension' type='nominal' />
+            <column caption='First Year' datatype='integer' name='[first_year]' role='dimension' type='quantitative' />
+            <column caption='Non Compliant Samples' datatype='integer' name='[non_compliant_samples]' role='measure' type='quantitative' />
+            <column-instance column='[commune_name]' derivation='None' name='[none:commune_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[department_code]' derivation='None' name='[none:department_code:nk]' pivot='key' type='nominal' />
+            <column-instance column='[first_year]' derivation='None' name='[none:first_year:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[consecutive_failed_years]' derivation='Sum' name='[sum:consecutive_failed_years:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[non_compliant_samples]' derivation='Sum' name='[sum:non_compliant_samples:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.17urufa1qqcxo71e8u7nx0vartiy].[none:department_code:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;1&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;10&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;11&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;12&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;13&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;14&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;15&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;16&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;17&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;18&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;19&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;2&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;21&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;22&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;23&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;24&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;25&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;26&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;27&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;28&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;29&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;3&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;30&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;31&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;32&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;33&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;34&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;35&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;36&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;37&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;38&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;39&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;4&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;40&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;41&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;42&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;43&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;44&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;45&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;46&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;47&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;48&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;49&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;5&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;50&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;51&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;52&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;53&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;54&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;55&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;56&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;57&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;58&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;59&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;6&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;60&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;61&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;62&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;63&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;64&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;65&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;66&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;67&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;68&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;69&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;7&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;70&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;71&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;72&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;73&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;74&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;75&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;76&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;77&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;78&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;79&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;8&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;80&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;81&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;82&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;83&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;84&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;85&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;86&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;87&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;88&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;89&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;9&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;90&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;91&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;92&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;93&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;94&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;95&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;971&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;972&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;973&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;974&quot;' />
+              <groupfilter function='member' level='[none:department_code:nk]' member='&quot;976&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.17urufa1qqcxo71e8u7nx0vartiy].[none:department_code:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.17urufa1qqcxo71e8u7nx0vartiy].[none:first_year:ok]' value='169' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='height' field='[federated.17urufa1qqcxo71e8u7nx0vartiy].[none:first_year:ok]' value='22' />
+            <format attr='width' field='[federated.17urufa1qqcxo71e8u7nx0vartiy].[none:department_code:nk]' value='132' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.17urufa1qqcxo71e8u7nx0vartiy].[sum:non_compliant_samples:qk]' palette='orange_gold_10_0' type='interpolated' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Square' />
+            <encodings>
+              <color column='[federated.17urufa1qqcxo71e8u7nx0vartiy].[sum:non_compliant_samples:qk]' />
+              <text column='[federated.17urufa1qqcxo71e8u7nx0vartiy].[sum:consecutive_failed_years:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.17urufa1qqcxo71e8u7nx0vartiy].[none:department_code:nk] / [federated.17urufa1qqcxo71e8u7nx0vartiy].[none:commune_name:nk])</rows>
+        <cols>[federated.17urufa1qqcxo71e8u7nx0vartiy].[none:first_year:ok]</cols>
+      </table>
+      <simple-id uuid='{5F032D97-ACF7-4573-BCFF-DC67759F55CD}' />
+    </worksheet>
+    <worksheet name='Top Chronic Communes'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='userneedsresult1' name='federated.17urufa1qqcxo71e8u7nx0vartiy' />
+          </datasources>
+          <datasource-dependencies datasource='federated.17urufa1qqcxo71e8u7nx0vartiy'>
+            <column caption='Streak ID' datatype='string' name='[Calculation_1357629192937472]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='[commune_name] + &quot; (&quot; + STR([first_year]) + &quot;-&quot; + STR([last_year]) + &quot;)&quot;' />
+            </column>
+            <column caption='Weighted Failure Rate' datatype='real' default-format='p0.0%' name='[Calculation_1357629193101313]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([non_compliant_samples]) / SUM([assessed_samples])' />
+            </column>
+            <column caption='Assessed Samples' datatype='integer' name='[assessed_samples]' role='measure' type='quantitative' />
+            <column caption='Commune Name' datatype='string' name='[commune_name]' role='dimension' type='nominal' />
+            <column caption='Consecutive Failed Years' datatype='integer' name='[consecutive_failed_years]' role='measure' type='quantitative' />
+            <column caption='First Year' datatype='integer' name='[first_year]' role='dimension' type='quantitative' />
+            <column caption='Last Year' datatype='integer' name='[last_year]' role='dimension' type='quantitative' />
+            <column-instance column='[consecutive_failed_years]' derivation='Max' name='[max:consecutive_failed_years:qk]' pivot='key' type='quantitative' />
+            <column caption='Non Compliant Samples' datatype='integer' name='[non_compliant_samples]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_1357629192937472]' derivation='None' name='[none:Calculation_1357629192937472:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1357629193101313]' derivation='User' name='[usr:Calculation_1357629193101313:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.17urufa1qqcxo71e8u7nx0vartiy].[none:Calculation_1357629192937472:nk]'>
+            <groupfilter count='20' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='SUM([consecutive_failed_years])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:Calculation_1357629192937472:nk]' user:ui-manual-selection='true' user:ui-manual-selection-all-when-empty='true' user:ui-manual-selection-is-empty='true' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <computed-sort column='[federated.17urufa1qqcxo71e8u7nx0vartiy].[none:Calculation_1357629192937472:nk]' direction='DESC' using='[federated.17urufa1qqcxo71e8u7nx0vartiy].[max:consecutive_failed_years:qk]' />
+          <slices>
+            <column>[federated.17urufa1qqcxo71e8u7nx0vartiy].[none:Calculation_1357629192937472:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.17urufa1qqcxo71e8u7nx0vartiy].[none:Calculation_1357629192937472:nk]' value='240' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.17urufa1qqcxo71e8u7nx0vartiy].[usr:Calculation_1357629193101313:qk]' palette='green_10_0' type='interpolated' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.17urufa1qqcxo71e8u7nx0vartiy].[usr:Calculation_1357629193101313:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.17urufa1qqcxo71e8u7nx0vartiy].[none:Calculation_1357629192937472:nk]</rows>
+        <cols>[federated.17urufa1qqcxo71e8u7nx0vartiy].[max:consecutive_failed_years:qk]</cols>
+      </table>
+      <simple-id uuid='{AB81D704-76E3-4220-9E43-2F11B0512214}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard'>
+      <style />
+      <size sizing-mode='automatic' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98120' id='8' param='horz' type-v2='layout-flow' w='99034' x='483' y='940'>
+            <zone h='98120' id='6' type-v2='layout-basic' w='41279' x='483' y='940'>
+              <zone h='11497' id='3' name='KPI Summary' show-title='false' w='41279' x='483' y='940'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='24457' id='5' name='Failure Reason' w='41279' x='483' y='12437'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='62166' id='14' name='Department Breakdown' w='41279' x='483' y='36894'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone fixed-size='957' h='98120' id='12' is-fixed='true' type-v2='layout-basic' w='57755' x='41762' y='940'>
+              <zone h='3874' id='7' param='vert' type-v2='layout-flow' w='57755' x='41762' y='940'>
+                <zone fixed-size='268' h='3874' id='9' is-fixed='true' name='Failure Reason' pane-specification-id='0' param='[federated.17urufa1qqcxo71e8u7nx0vartiy].[none:failure_reason:nk]' type-v2='color' w='57755' x='41762' y='940'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone h='94246' id='13' param='vert' type-v2='layout-flow' w='57755' x='41762' y='4814'>
+                <zone fixed-size='422' h='50529' id='10' is-fixed='true' name='Top Chronic Communes' w='57755' x='41762' y='4814'>
+                  <layout-cache minwidth='340' type-h='cell' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='43717' id='20' name='Non Compliance Heat Map' w='57755' x='41762' y='55343'>
+                  <layout-cache type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1250' minheight='1250' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='29' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='84000' id='28' param='vert' type-v2='layout-flow' w='84000' x='8000' y='8000'>
+                <zone fixed-size='83' h='11497' id='3' is-fixed='true' name='KPI Summary' show-title='false' w='41279' x='483' y='940'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='50529' id='10' is-fixed='true' name='Top Chronic Communes' w='57755' x='41762' y='4814'>
+                  <layout-cache minwidth='340' type-h='cell' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='188' h='24457' id='5' is-fixed='true' name='Failure Reason' w='41279' x='483' y='12437'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='268' h='3874' id='9' name='Failure Reason' pane-specification-id='0' param='[federated.17urufa1qqcxo71e8u7nx0vartiy].[none:failure_reason:nk]' type-v2='color' w='57755' x='41762' y='940'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='62166' id='14' is-fixed='true' name='Department Breakdown' w='41279' x='483' y='36894'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='43717' id='20' is-fixed='true' name='Non Compliance Heat Map' w='57755' x='41762' y='55343'>
+                  <layout-cache type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{05D77FBE-5D48-4D3D-958E-B03251595F16}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' maximized='true' name='KPI Summary'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.17urufa1qqcxo71e8u7nx0vartiy].[__tableau_internal_object_id__].[cnt:userneedsresult1.csv_E3D3361D80D54D4E9E6720F42D3EA3C7:qk]' show-domain='false' show-null-ctrls='false' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{4B04283C-D609-420B-8DB8-ADE94524B5F6}' />
+    </window>
+    <window class='worksheet' name='Failure Reason'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.17urufa1qqcxo71e8u7nx0vartiy].[none:failure_reason:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{AC8A5176-B272-481C-923D-4008803D1476}' />
+    </window>
+    <window class='worksheet' name='Top Chronic Communes'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.17urufa1qqcxo71e8u7nx0vartiy].[usr:Calculation_1357629193101313:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{C1FA57A3-A500-4D5E-8746-F42DD8889C5D}' />
+    </window>
+    <window class='worksheet' name='Department Breakdown'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{70F36661-6682-4E7A-A3C0-301519079029}' />
+    </window>
+    <window class='worksheet' name='Non Compliance Heat Map'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.17urufa1qqcxo71e8u7nx0vartiy].[sum:non_compliant_samples:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{8CB598A9-FD7C-47A1-86C5-67A4BEBB2A36}' />
+    </window>
+    <window class='dashboard' name='Dashboard'>
+      <viewpoints>
+        <viewpoint name='Department Breakdown'>
+          <zoom type='fit-width' />
+        </viewpoint>
+        <viewpoint name='Failure Reason' />
+        <viewpoint name='KPI Summary' />
+        <viewpoint name='Non Compliance Heat Map' />
+        <viewpoint name='Top Chronic Communes'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{1FD497B1-F11F-4AB8-A406-5858D9C020DE}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='59' name='KPI Summary' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAAA7CAYAAAAtiYXdAAAACXBIWXMAABJ0AAASdAHeZh94
+      AAAM7UlEQVR4nO2ae1hUR5qH3yiy4WIPBjaicWVkHVE0UYc2A2ijIhfB2MHFx8uDiBodUJeb
+      8RIl4pBI2KjQG8k4MrhPNIQVEBRFCRpDEEwHFK8RIoZlgkFI3EbcNqCSzmT/aBoa5Wog7rOn
+      3r+6q7766qs69atTl/PMzz///DMCgUQZ8LQDEAieJkIAAkkjBCCQNEIAAkkjBCCQNEIAAkkj
+      BCCQNEIAAkkjBCCQNEIAAkkjBCCQNEIAgv9z6Joa0Gi0NP8yJzRoNGi7cfJMn3wMV5FNbGYZ
+      YI58SSTedo/kV59E9VEpTcD4+VH4OfziGnuO7g6XsvaSfKSYmiYwH+GMz/KVBE15/lcMop/R
+      NdFwt4mBMhtkpsYZhWyTr+PEnARKY9z6oeJ6Pk/eS8HtR9OfZ0bIKqZa98BF9QEC/BMhNIvU
+      ILuWpAD8E0eTUBrDE0fd4nd0Qintm36fywcTOPGdnCWR3pg8qf92fH+JI0fyMTO7T7GVN95r
+      Hdtllx9/n4y8u3D/Ps2KX1EA2nPsfC2c9JpnGTfVgz8Mgfu3zrHv+LT/XwK4dYh/7fBhD2Xy
+      vHmYjh/aTxX/QGXBEY7cfI7hQ541Sh+Fw7IeurAczYx582C0ZT/E1xFmTBhjyqb4P3HHwaWP
+      BACAOxERt4k7fJ7qtY60vQSqOa/WoFiyhFvJH/Rddd3SiPq9raTXjGHNgWRWjGmbGpubH38v
+      6poauMdghpj3YZc8SrOWBp15/9bRDgf8oqLwe6KyzWgbdJgPMe9+kLi/ybEnfcNYT2VV1NQe
+      GutoamjCZIgM0+6NO8XEKZjw6YeJfi+pb/cA/zhtBpMqTlFQbZT4fTFFFa7MUDyq8EbKs6JZ
+      4aVALpcjl8tReK0l6apWn/3gMnuWKVkUV0hLCrqqVNYql5FQ/D/dB9N4hqyj9YxcFtVu8AOY
+      mrb919XlE7dYgbObJ55uzij81pNVpWszLlGhVO4k99IB1s+fiYtcjtzlFSKyqtAZ+whsyZPL
+      UXitIPqkUSdoz6EKnImLq7u+jsUq1HeM6kBHXX4cgTNd9H3hMpPADyoAuJUZjlKposTI2jjt
+      VmY4yjX7qQLytytRKpVG9rfIDFeiVOn/fZO2BqVyJ2rjqrnB/teUBCZfMwTLOVUgM11ccfd0
+      w1mxGJX6Du2K9ILbhSrWzG/rG5eZ84nOrTPyV4JKqSQ881YXXnRUZa3HT+GMm6c7ri6vEJF+
+      o/0eQXuVA+v9UMjlyOUK/N48Tl2n/mT4hoXgUJ/ex5vgoc4oHCooLq1vTao/W8Dl6bOYbvGo
+      sYYvv9Dw4koVaXl55KWp8Bt2keSIPZzTAc9OIuiPU2jIiiW+UAu6Kj7cqqJy8gpWOv+m+1iu
+      XEDNMGYpxnRuo7uAatlGjpn6oUrLIy97L0usS4hbHYe6scXm4V1qa9OJ2/FfvBi0k5Q0FYvH
+      1HN2Vyrn9C3k6FsbOTZgPonZeeTlpaFa+SLf3TA80GpSQ8PJGBBIcr6a4sIUQqxyCAtNxSAR
+      be4m/mVjLqav7iAtL4/s5HX83uyBPsRGDbW1d3loHLZRmpXTYsICp2IDjJ0bRlhYGGFhnozS
+      W9KoqaX2rr70b13+wODaw5w0VsCNzzh25Qde+v0EfbSpoYRnDCAwOR91cSEpIVbkhIWSajyp
+      9YLKkovYzI0iOTuPvOz9RE65R270VrK+N1g85G5tLZrGziXWqI5jddyXTIzOobBYTe6OaVTv
+      DCG20PCQqkkNDSbxy39iyb/tJzv7L2yYObLrwOwCiFo+si+XQAB2zPByIPF0AfX+/ljTSIn6
+      PFNct2PB8cdsF+7a0/bXRsHrm5ZQsFTNV7fgZTuwcF3HtlfPEhYbj71vJXs0r7L7r27IehKK
+      TsePyLB8THhtNJ76T9LrJ7Hhw9dRDAWwIVi1mRve0aTkrcHV37CLm0PswbYN2Xx3ew6W6Vpm
+      se/5rgZsPBRMGmGDCTbYLIhEbqik/DhpZfaEZK1gggxgHAGh/qQtzeR4eRBrHW9wcN8ZzObv
+      ISniZf0DsZlL5ISeNBIsRjnjMaCCD8hj+EQPPLpaidjNwMshkQPqi+jc9HVVf1HITZkPUU4A
+      5RxPK8M+JIsV+mAZFxCKf9pSMo+XE/TI3q6V2iucPm08H9vykscEngdcN6Tg2ppuw4Jt4ZTk
+      R1NeAfRoa9LImayjaOcksNVzGCaAuSKUVdMziT56ho1uvlhcyOA/yoax/EMVwY76IT1i1ksM
+      23OmC78mOC6L6GsBgJ2LGyMT1ZQ0+uPLWQrUU/DYYg0/PG6ru3OdjzM+4uOCq9Q0AT/dQ8Nw
+      IwsLXDe/w8I5wSSmjGT5h5tx7WJA95brZZfAIQhn4wchG89L9rC3vAL8XTst28YYnN1t+Sgl
+      GM+iyUz1mIGf9ytMGqVfO9d/dY06zNF+fZrTXxvK/B1b6ritAeq/5PJNUBgGf7/SMkEdOMOV
+      N17GiWoKTlUg81mHE0D9V1yrA3Pt15xuC5a/20LdbU3nbq/nsHv3J0YJM4lqEQDN31J0MJOj
+      Zz7jhgbgAQ2Ae49jvk7ZJbBxraXg9OnWVK3ZMPjbf6MBNNcuox00mcmOvexBC7d+6PMxCmYN
+      20/B2Ua8zNQU2Tuz1prHBdCoJm5xGGfHrGLDmyFMsn0WajJYu/LzThzfpfa7JnDs0fwPdvY4
+      cIKrZY1g17FqHj6432nxH3U9XfWa4BSZzQmfAnI+zuPM4URC9qmw9Y8nfbMrDx40AVXk7N6N
+      8RBh+HAc/6GHVfQhdjO8cEjMpLh8A07WxRRVyPBZ56TPfPCAJqAqZze72wfL8K6C7XQTXE3q
+      qkW83+RL5KYE3vitFfAFu2bH9CLihzy4D5rPU9h9daBR+jMMH2WBCejfxDbPYdULrwb6YdJx
+      ZOZsG15Tl3DOrAh7rxU8ei0AwIWTHK33ZocqGHdDFI0WjwTUiDpuC+k2f2Sbbx4x299lljwW
+      955owG42ykmJ7ExNp8prBfYdtNTBcRLklnHdWCO6aqqqYLzvP/e8yZjw3FgPgsZ6EBSp486R
+      1/GKPcmFza64jZ2ADB0BiakEddgR45gwDLLU51qXJf1KyzIo87NyFtkWcFnmw+qW8c8LY5kg
+      A11AYuuZ/C+iuoDcspGsytjKAntD4m/one4dcJwEuc9v4nBMxzN2vaUM6qr4phEce7lC6Jeb
+      YEdnN8yKEtl5ygo3l0460sISGV9x/vwddOho+tsnqGIPUWVkoi3cQUyuLaFvr2Du2u0stzpJ
+      VExu66lQiUqJUhlOxwcIQ/HfEsr4qj0EBcaRc60GjaaGa6cPsDlZDYD1bD/cySchJodvm4Hm
+      23zydiwnmM7CuS/0sLVqEiOSKKpsubnUaam+qQGZJRYAE93xsa5gb/SfKa1r0re1oZKipAgS
+      1QCOzF82hfuZW9mSU0mDVktDzTUyTl4BwNJSBlRyqbQl/hwVsYeq2ofwwihGD4Kio0eo1GjQ
+      1Nxu7aPH0S+D6j7NYV/heWQ+7ji15k3E3ceair3R/Lm0jiad/ni4siiJCH2wvcPSEhk3OV/y
+      LfruLSU9+i/k98qJNdM8psCJWLbkVOpvdpu11FzLIS46nWrAepoHUwad4b2YHCobtGgbKvkk
+      49MuToHa6J8Jx8kdH9JJt1hOp4cwTgsInniMnaFeHAIG2U4jJNgT+4v6sxW0+bz7p1PYhqQS
+      YG8COBK8fTmfLn2bmNxpxPvKeHi3ltrawXR2gGBiH0RiErwVvY+YZVktqWaMeO19/U8Lb95M
+      +obItTHMc215LZv9joD3tuHbw5UWvMBIkwSiA5O596Ohit8REB+sH1gmTkTuf4t7q+MImWu4
+      BxnE4HGevDFb/2+o/7sk/RDNlncW4RnTkr/w31ngDdaei5nz13WkhPiRwiAGj1MS6DKSi0eM
+      G+pK0PppXNgVy6LZAHO6vEXVL4MSOXRTxsIkJ2NHOEXu5617q4kLmUtrtIPH4WkItjdYzybQ
+      /wNej5+Ha7y+X/xjlLjlxvfKzVD/d0nSbCT8nUW4G1ZPZiN4eelWbACGvsqG9UWE7YphUT4w
+      yJZpvg705GXQN59CPDE6mhru0vSTKTKbX3a50R3NWg3a5oGYWw3hsXuolk8JfqKT/J7Q6qPz
+      tuhjANPHPllo7wNzq/aXZQbfpjJsOizYWgEabTMDHy3/uCFajZbmLmI1+KK7OntAl33fGwz9
+      MNAcq44u6Fpi7rR/O+ApC0AgeLqIr0EFkkYIQCBpul2RlZaW/hpxCARPBbEHEEgasQQSSBoh
+      AIGkEQIQSBohAIGkEQIQSBohAIGkEQIQSBohAIGkEQIQSBohAIGkEQIQSBohAIGkEQIQSBoh
+      AIGkEQIQSBohAIGkEQIQSBohAIGkEQIQSBohAIGkEQIQSBohAIGkEQIQSBohAIGkEQIQSBoh
+      AIGkEQIQSBohAIGkEQIQSJr/BbeFw5gYx+zYAAAAAElFTkSuQmCC
+    </thumbnail>
+  </thumbnails>
+</workbook>
